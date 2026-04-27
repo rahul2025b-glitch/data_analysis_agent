@@ -1,19 +1,31 @@
-# 🎈 Blank app template
+# 📊 Data Analysis Agent
 
-A simple Streamlit app template for you to modify!
+An intelligent Data Analysis Agent that automates data cleaning, exploration, visualization, and insight generation using Python and modern data science tools.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+---
 
-### How to run it on your own machine
+## 🚀 Features
 
-1. Install the requirements
+- 📥 Data Ingestion (CSV, Excel, APIs)
+- 🧹 Data Cleaning & Preprocessing
+- 📊 Exploratory Data Analysis (EDA)
+- 📈 Data Visualization (Graphs & Charts)
+- 🤖 Automated Insights Generation
+- 📉 Statistical Analysis
+- 🔍 Query-based Data Interaction
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+---
 
-2. Run the app
+## 🛠️ Tech Stack
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+- Python 🐍
+- Pandas
+- NumPy
+- Matplotlib / Seaborn
+- Scikit-learn
+- Jupyter Notebook
+- OpenAI API (optional for AI-driven insights)
+
+---
+
+## 📂 Project Structure
